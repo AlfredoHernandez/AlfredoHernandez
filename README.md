@@ -87,5 +87,10 @@ I have led critical migrations from legacy codebases to modern, tested architect
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlfredoHernandez/AlfredoHernandez/output/stats-light.svg">
   <img alt="GitHub stats of Alfredo Hernández" src="https://raw.githubusercontent.com/AlfredoHernandez/AlfredoHernandez/output/stats-light.svg">
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlfredoHernandez/AlfredoHernandez/output/top-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlfredoHernandez/AlfredoHernandez/output/top-langs-light.svg">
+  <img alt="Top languages of Alfredo Hernández" src="https://raw.githubusercontent.com/AlfredoHernandez/AlfredoHernandez/output/top-langs-light.svg">
+</picture>
 
 </div>
