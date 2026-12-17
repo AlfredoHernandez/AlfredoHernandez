@@ -6,7 +6,7 @@
   <img alt="Alfredo Hernández" src="assets/logo-light-mode.png" width="480">
 </picture>
 
-**Senior Mobile Engineer** · iOS & Android · Mexico 🇲🇽
+**Alfredo Hernández** · Senior Mobile Engineer · iOS & Android · Mexico 🇲🇽
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfredohernandezalarcon/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@alfredohdz.io)
@@ -18,9 +18,9 @@
 
 ### About Me
 
-Senior Mobile Engineer with **10+ years of experience** building scalable **iOS and Android** apps, mostly for the fintech and banking sectors. I write native apps in **Swift** and **Kotlin**, with TDD and modern architectures (MVVM, VIPER, Clean Architecture).
+I'm a Senior Mobile Engineer with **10+ years of experience** building scalable mobile apps, mostly for the fintech and banking sectors. Today I build native apps for both **iOS** and **Android**, in **Swift** and **Kotlin**, with TDD and modern architectures (MVVM, VIPER, Clean Architecture).
 
-Proven track record leading critical migrations from legacy codebases to modern, tested architectures. Strong advocate for clean code, SOLID principles, and agile methodologies.
+I have led critical migrations from legacy codebases to modern, tested architectures. I care about clean code, SOLID principles and agile methodologies.
 
 🤖 **AI-assisted development:** I use AI coding agents every day, and I build tools that help them write better software: agents, skills and workflows that follow TDD, clean code and small, reviewed pull requests.
 
@@ -74,9 +74,9 @@ Proven track record leading critical migrations from legacy codebases to modern,
 
 ### Featured Projects
 
-**🚇 [Metro CDMX](https://alfredohdz.io/Metro/)** — iOS app for navigating Mexico City's metro system
+**🚇 Metro CDMX** — iOS and Android app for navigating Mexico City's metro system · [App Store](https://apps.apple.com/app/metro-cdmx/id1575157353) · [Google Play](https://play.google.com/store/apps/details?id=io.alfredohdz.metrocdmx)
 
-**🛠️ [Atelier](https://github.com/AlfredoHernandez/atelier)** — Workspace for building iOS and Android apps with AI agents (Claude Code and Cursor): rules, skills and hooks that guide the agent through branch, TDD, atomic commits, code review and pull request
+**🛠️ [Atelier](https://github.com/AlfredoHernandez/atelier)** — Workspace for building iOS and Android apps with AI agents (Claude Code and Cursor): rules, skills and hooks that guide the agent through branching, TDD, atomic commits, code review and opening a pull request
 
 ---
 
