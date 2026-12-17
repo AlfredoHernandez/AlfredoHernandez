@@ -77,15 +77,3 @@ I have led critical migrations from legacy codebases to modern, tested architect
 **🚇 Metro CDMX** — iOS and Android app for navigating Mexico City's metro system · [App Store](https://apps.apple.com/app/metro-cdmx/id1575157353) · [Google Play](https://play.google.com/store/apps/details?id=io.alfredohdz.metrocdmx)
 
 **🛠️ [Atelier](https://github.com/AlfredoHernandez/atelier)** — Workspace for building iOS and Android apps with AI agents (Claude Code and Cursor): rules, skills and hooks that guide the agent through branching, TDD, atomic commits, code review and opening a pull request
-
----
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AlfredoHernandez&theme=tokyo-night&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AlfredoHernandez&theme=github-light&hide_border=true">
-  <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AlfredoHernandez&theme=tokyo-night&hide_border=true">
-</picture>
-
-</div>
