@@ -22,6 +22,8 @@ Senior Mobile Engineer with **10+ years of experience** building scalable **iOS 
 
 Proven track record leading critical migrations from legacy codebases to modern, tested architectures. Strong advocate for clean code, SOLID principles, and agile methodologies.
 
+🤖 **AI-assisted development:** I use AI coding agents every day, and I build tools that help them write better software: agents, skills and workflows that follow TDD, clean code and small, reviewed pull requests.
+
 💼 **Open to:** Freelance projects & consulting
 
 > *"Clean code always looks like it was written by someone who cares."* — Robert C. Martin
@@ -60,11 +62,21 @@ Proven track record leading critical migrations from legacy codebases to modern,
   <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
 </p>
 
+**AI**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor">
+</p>
+
 ---
 
 ### Featured Projects
 
 **🚇 [Metro CDMX](https://alfredohdz.io/Metro/)** — iOS app for navigating Mexico City's metro system
+
+**🛠️ [Atelier](https://github.com/AlfredoHernandez/atelier)** — Workspace for building iOS and Android apps with AI agents (Claude Code and Cursor): rules, skills and hooks that guide the agent through branch, TDD, atomic commits, code review and pull request
 
 ---
 
