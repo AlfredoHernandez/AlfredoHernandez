@@ -6,7 +6,7 @@
   <img alt="Alfredo Hernández" src="assets/logo-light-mode.png" width="480">
 </picture>
 
-**Senior iOS Engineer** · Mexico 🇲🇽
+**Senior Mobile Engineer** · iOS & Android · Mexico 🇲🇽
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfredohernandezalarcon/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@alfredohdz.io)
@@ -18,11 +18,9 @@
 
 ### About Me
 
-Senior iOS Engineer with **10+ years of experience** building scalable mobile applications for fintech and banking sectors. Specialized in Swift, TDD, and modern iOS architectures (MVVM, VIPER, Clean Architecture).
+Senior Mobile Engineer with **10+ years of experience** building scalable **iOS and Android** apps, mostly for the fintech and banking sectors. I write native apps in **Swift** and **Kotlin**, with TDD and modern architectures (MVVM, VIPER, Clean Architecture).
 
 Proven track record leading critical migrations from legacy codebases to modern, tested architectures. Strong advocate for clean code, SOLID principles, and agile methodologies.
-
-🔭 **Currently:** iOS Engineer at **EarnIn**
 
 💼 **Open to:** Freelance projects & consulting
 
@@ -32,6 +30,8 @@ Proven track record leading critical migrations from legacy codebases to modern,
 
 ### Tech Stack
 
+**iOS**
+
 <p>
   <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift">
   <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI">
@@ -39,8 +39,25 @@ Proven track record leading critical migrations from legacy codebases to modern,
   <img src="https://img.shields.io/badge/Combine-FF6F00?style=flat-square&logo=apple&logoColor=white" alt="Combine">
   <img src="https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white" alt="Objective-C">
   <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode">
+</p>
+
+**Android**
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Coroutines">
+  <img src="https://img.shields.io/badge/Hilt-34A853?style=flat-square&logo=android&logoColor=white" alt="Hilt">
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio">
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle">
+</p>
+
+**Tools**
+
+<p>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=white" alt="Fastlane">
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
 </p>
 
 ---
