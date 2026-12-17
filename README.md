@@ -1,6 +1,10 @@
 <div align="center">
 
-# Alfredo Hernández
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark-mode.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/logo-light-mode.png">
+  <img alt="Alfredo Hernández" src="assets/logo-light-mode.png" width="480">
+</picture>
 
 **Senior iOS Engineer** · Mexico 🇲🇽
 
