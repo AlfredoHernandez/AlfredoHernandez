@@ -27,13 +27,11 @@ jobs:
   # Third-party code runs here without write access; only the publish job can write.
   generate:
     runs-on: ubuntu-latest
-    env:
-      CARD_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
     steps:
       - name: Choose stats to hide
         id: stats
         env:
-          GH_TOKEN: ${{ env.CARD_TOKEN }}
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           counts=$(gh api graphql -f login="$PROFILE_LOGIN" -f query='
             query($login: String!) {
@@ -55,7 +53,7 @@ jobs:
           card: stats
           options: ${{ steps.stats.outputs.options }}&${{ env.CARD_STYLE }}&${{ env.LIGHT_COLORS }}
           path: cards/stats-light.svg
-          token: ${{ env.CARD_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           core_version: ${{ env.CORE_VERSION }}
           fail_on_error: "true"
 
@@ -65,7 +63,7 @@ jobs:
           card: stats
           options: ${{ steps.stats.outputs.options }}&${{ env.CARD_STYLE }}&${{ env.DARK_COLORS }}
           path: cards/stats-dark.svg
-          token: ${{ env.CARD_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           core_version: ${{ env.CORE_VERSION }}
           fail_on_error: "true"
 
@@ -75,7 +73,7 @@ jobs:
           card: top-langs
           options: username=${{ env.PROFILE_LOGIN }}&${{ env.LANGS_OPTIONS }}&${{ env.CARD_STYLE }}&${{ env.LIGHT_COLORS }}
           path: cards/top-langs-light.svg
-          token: ${{ env.CARD_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           core_version: ${{ env.CORE_VERSION }}
           fail_on_error: "true"
 
@@ -85,7 +83,7 @@ jobs:
           card: top-langs
           options: username=${{ env.PROFILE_LOGIN }}&${{ env.LANGS_OPTIONS }}&${{ env.CARD_STYLE }}&${{ env.DARK_COLORS }}
           path: cards/top-langs-dark.svg
-          token: ${{ env.CARD_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           core_version: ${{ env.CORE_VERSION }}
           fail_on_error: "true"
 
