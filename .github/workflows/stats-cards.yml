@@ -45,7 +45,7 @@ jobs:
           if [ "$issues" -eq 0 ]; then hidden+=(issues); fi
           if [ "$contribs" -eq 0 ]; then hidden+=(contribs); fi
           echo "Issues: $issues, contributed to: $contribs, hidden: ${hidden[*]:-none}"
-          echo "options=username=$PROFILE_LOGIN&show_icons=true&custom_title=GitHub%20Stats&hide=$(IFS=,; echo "${hidden[*]}")" >> "$GITHUB_OUTPUT"
+          echo "options=username=$PROFILE_LOGIN&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&hide=$(IFS=,; echo "${hidden[*]}")" >> "$GITHUB_OUTPUT"
 
       - name: Generate light stats card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
