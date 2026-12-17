@@ -9,7 +9,7 @@ on:
     paths: [.github/workflows/stats-cards.yml]
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: stats-cards
@@ -17,13 +17,13 @@ concurrency:
 
 env:
   CARD_OPTIONS: username=AlfredoHernandez&show_icons=true&hide_border=true&bg_color=00000000&custom_title=GitHub%20Stats
+  CORE_VERSION: "2.3.1"
 
 jobs:
-  update:
+  # Third-party code runs here with a read-only token; only the publish job can write.
+  generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-
       - name: Generate light card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
@@ -31,6 +31,7 @@ jobs:
           options: ${{ env.CARD_OPTIONS }}&title_color=1f2328&text_color=59636e&icon_color=0969da&ring_color=0969da
           path: cards/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: ${{ env.CORE_VERSION }}
           fail_on_error: "true"
 
       - name: Generate dark card
@@ -40,13 +41,33 @@ jobs:
           options: ${{ env.CARD_OPTIONS }}&title_color=f0f6fc&text_color=9198a1&icon_color=4493f8&ring_color=4493f8
           path: cards/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: ${{ env.CORE_VERSION }}
           fail_on_error: "true"
 
-      # main is protected and only accepts pull requests, so the cards live on their own branch.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: stats-cards
+          path: cards/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  # main is protected and only accepts pull requests, so the cards live on their own branch.
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: stats-cards
+          path: ${{ runner.temp }}/cards
+
       - name: Publish cards to the output branch
         run: |
-          mv cards "$RUNNER_TEMP/cards"
-          if git ls-remote --exit-code --heads origin output >/dev/null; then
+          if git ls-remote --exit-code origin refs/heads/output >/dev/null; then
             git fetch --depth=1 origin output:refs/remotes/origin/output
             git switch -c output origin/output
           else
